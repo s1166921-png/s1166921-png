@@ -13,6 +13,6 @@ Small offline tools for marketplace operations, warehouse reconciliation, and do
 | 做账准备 · Bookkeeping | [`voucher-preflight`](https://github.com/s1166921-png/voucher-preflight) | 在导入前检查 CSV 凭证的借贷平衡、重复来源和币种。<br>Check journal balance, duplicate source rows, and currency before import. |
 | 文案复核 · Editorial | [`zh-claim-lint`](https://github.com/s1166921-png/zh-claim-lint) | 发稿前对照原文，找出缺乏来源支持的日期、金额、百分比和公告编号。<br>Flag dates, amounts, percentages, and notice IDs absent from the source. |
 
-**第一次试用？** 从 FBA 仓库核对样例开始：两份记录都是 10 件，报告仍能定位商品 A 少 2 件、商品 B 多 2 件。想反馈问题，请用虚构数据复现，不要附原始业务文件。
+**第一次试用？** 从 [FBA 仓库核对样例](https://github.com/s1166921-png/fba-removal-reconcile#试用--quick-start) 开始：两份记录都是 10 件，报告仍能定位商品 A 少 2 件、商品 B 多 2 件。想反馈问题，请用虚构数据复现，不要附原始业务文件。
 
-**Start here:** Run the FBA demo to see why matching parcel totals can hide item-level discrepancies. Use fictional data when opening an issue.
+**Start here:** [Run the FBA demo](https://github.com/s1166921-png/fba-removal-reconcile#试用--quick-start) to see why matching parcel totals can hide item-level discrepancies. Use fictional data when opening an issue.
