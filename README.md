@@ -1,16 +1,18 @@
-## Hi there 👋
+# 跨境业务开源工具箱 · Offline Operations Toolkit
 
-<!--
-**s1166921-png/s1166921-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+这里收录面向跨境电商、仓库和财务团队的离线小工具。每个项目都可独立运行，README 里有虚构样例，无需上传业务文件。
 
-Here are some ideas to get you started:
+Small offline tools for marketplace operations, warehouse reconciliation, and document checks. Each repository includes a fictional example you can run locally.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| 场景 / Task | 工具 / Tool | 用途 / What it does |
+| --- | --- | --- |
+| 资金对账 · Payouts | [`statement-normalize`](https://github.com/s1166921-png/statement-normalize) | 先统一流水日期和金额格式，保留源行号。<br>Normalize statement CSVs before matching. |
+| 资金对账 · Payouts | [`payout-reconcile`](https://github.com/s1166921-png/payout-reconcile) | 核对 Amazon 结算与收款流水，把证据不足的交易留待复核。<br>Match Amazon settlements to receipts, with uncertain candidates flagged. |
+| 仓库收货 · Warehouse | [`fba-removal-reconcile`](https://github.com/s1166921-png/fba-removal-reconcile) | 逐商品核对 FBA 移除件；箱内总数一致也能发现错货。<br>Catch item-level differences even when parcel totals agree. |
+| 做账准备 · Bookkeeping | [`pdf-page-preflight`](https://github.com/s1166921-png/pdf-page-preflight) | 逐页筛出需要 OCR 或人工复核的 PDF 页面。<br>Flag PDF pages that may need OCR or manual review. |
+| 做账准备 · Bookkeeping | [`voucher-preflight`](https://github.com/s1166921-png/voucher-preflight) | 在导入前检查 CSV 凭证的借贷平衡、重复来源和币种。<br>Check journal balance, duplicate source rows, and currency before import. |
+| 文案复核 · Editorial | [`zh-claim-lint`](https://github.com/s1166921-png/zh-claim-lint) | 发稿前对照原文，找出缺乏来源支持的日期、金额、百分比和公告编号。<br>Flag dates, amounts, percentages, and notice IDs absent from the source. |
+
+**第一次试用？** 从 FBA 仓库核对样例开始：两份记录都是 10 件，报告仍能定位商品 A 少 2 件、商品 B 多 2 件。想反馈问题，请用虚构数据复现，不要附原始业务文件。
+
+**Start here:** Run the FBA demo to see why matching parcel totals can hide item-level discrepancies. Use fictional data when opening an issue.
