@@ -10,6 +10,7 @@ Small offline tools for marketplace operations, warehouse reconciliation, and do
 | 资金对账 · Payouts | [`payout-reconcile`](https://github.com/s1166921-png/payout-reconcile) | 核对 Amazon 结算与收款流水，把证据不足的交易留待复核。<br>Match Amazon settlements to receipts, with uncertain candidates flagged. |
 | 仓库收货 · Warehouse | [`fba-removal-reconcile`](https://github.com/s1166921-png/fba-removal-reconcile) | 逐商品核对 FBA 移除件；箱内总数一致也能发现错货。<br>Catch item-level differences even when parcel totals agree. |
 | 做账准备 · Bookkeeping | [`pdf-page-preflight`](https://github.com/s1166921-png/pdf-page-preflight) | 逐页筛出需要 OCR 或人工复核的 PDF 页面。<br>Flag PDF pages that may need OCR or manual review. |
+| 做账准备 · Bookkeeping | [`xlsx-import-preflight`](https://github.com/s1166921-png/xlsx-import-preflight) | 核对最终 Excel 里保存的金额，发现错误的零值或空公式缓存。<br>Check saved XLSX amounts against independent expectations. |
 | 做账准备 · Bookkeeping | [`voucher-preflight`](https://github.com/s1166921-png/voucher-preflight) | 在导入前检查 CSV 凭证的借贷平衡、重复来源和币种。<br>Check journal balance, duplicate source rows, and currency before import. |
 | 文案复核 · Editorial | [`zh-claim-lint`](https://github.com/s1166921-png/zh-claim-lint) | 发稿前对照原文，找出缺乏来源支持的日期、金额、百分比和公告编号。<br>Flag dates, amounts, percentages, and notice IDs absent from the source. |
 
