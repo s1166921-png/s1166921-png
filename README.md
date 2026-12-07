@@ -17,3 +17,11 @@ Small offline tools for marketplace operations, warehouse reconciliation, and do
 **第一次试用？** 从 [FBA 仓库核对样例](https://github.com/s1166921-png/fba-removal-reconcile#试用--quick-start) 开始：两份记录都是 10 件，报告仍能定位商品 A 少 2 件、商品 B 多 2 件。想反馈问题，请用虚构数据复现，不要附原始业务文件。
 
 **Start here:** [Run the FBA demo](https://github.com/s1166921-png/fba-removal-reconcile#试用--quick-start) to see why matching parcel totals can hide item-level discrepancies. Use fictional data when opening an issue.
+
+## PDF 金额归行迷你评测 · PDF Row Grounding Mini-Benchmark
+
+两行金额对调后，页面金额清单和合计都不变，账却错了。用 4 份虚构 PDF（6 页、13 条标注）检查金额、正负号、币种和对应的账单行，而不只看数字是否出现。
+
+Swapping two amounts can leave the page's numbers and total unchanged. Test whether your parser assigns each signed amount to the correct row, currency, statement, and source page. This is a small regression check, not a production accuracy benchmark.
+
+[下载虚构 PDF 和标注 · Download dataset](https://huggingface.co/datasets/yzc666/pdf-row-grounding-mini-benchmark) · [运行评测 · Run locally](https://github.com/s1166921-png/pdf-page-preflight/tree/main/benchmarks/pdf-row-grounding)
